@@ -1,0 +1,12 @@
+# Ignorer l'environnement virtuel
+env_projet2/
+__pycache__/
+
+# Ignorer les données (TROP LOURD pour GitHub)
+data/
+*.tsv
+*.gz
+*.csv
+
+# Ignorer les fichiers système
+.DS_Store
