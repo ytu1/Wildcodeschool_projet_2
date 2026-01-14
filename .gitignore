@@ -10,3 +10,6 @@ data/
 
 # Ignorer les fichiers système
 .DS_Store
+
+#protection de fichier env 
+.env
