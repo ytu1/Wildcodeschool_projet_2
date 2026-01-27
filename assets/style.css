@@ -1,0 +1,40 @@
+/* Espacement du haut de page */
+.block-container {
+    padding-top: 1rem;
+}
+
+/* Style des boutons par défaut */
+div.stButton > button:first-child {
+    width: 100%;
+    background-color: #ff4b4b; /* Rouge Streamlit */
+    color: white;
+    border: none;
+    border-radius: 8px; /* Un peu plus arrondi */
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease; /* Animation douce */
+}
+
+/* Effet au survol de la souris (Hover) */
+div.stButton > button:hover {
+    background-color: #ff2b2b;
+    transform: scale(1.02); /* Le bouton grossit légèrement */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2); /* Petite ombre */
+}
+
+/* Texte d'information (Année, durée...) */
+.info-text {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+/* Titres des films */
+.titre-film {
+    font-weight: 700;
+    margin-top: 5px;
+    font-size: 1rem;
+    white-space: nowrap;      /* Empêche le titre de passer à la ligne */
+    overflow: hidden;         /* Cache ce qui dépasse */
+    text-overflow: ellipsis;  /* Ajoute "..." à la fin */
+}
