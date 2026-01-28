@@ -1,40 +1,96 @@
-/* Espacement du haut de page */
-.block-container {
-    padding-top: 1rem;
+/* --- CONFIGURATION GÉNÉRALE --- */
+
+/* Fond général sombre */
+.stApp {
+    background-color: #0e1117;
+    color: white;
 }
 
-/* Style des boutons par défaut */
+/* Titres (H1, H2, H3) en rouge/orange cinéma */
+h1, h2, h3 {
+    color: #ff4b4b !important;
+    font-family: 'Arial', sans-serif;
+    font-weight: 700;
+}
+
+/* Espacement du haut pour éviter que le titre colle */
+.block-container {
+    padding-top: 2rem;
+}
+
+/* --- FICHE FILM (Mode Détails) --- */
+
+/* Le bloc "Hero" (la carte du film sélectionné) */
+.movie-hero {
+    background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5); /* Belle ombre portée */
+    margin-bottom: 2rem;
+    border: 1px solid #374151;
+}
+
+/* Le texte du résumé (Synopsis) */
+.movie-synopsis {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #d1d5db; /* Gris clair lisible */
+    margin-top: 1rem;
+    font-style: italic;
+    background-color: rgba(255,255,255,0.05); /* Fond très léger sous le texte */
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #ff4b4b; /* Petite barre rouge à gauche */
+}
+
+/* --- BOUTONS --- */
+
+/* Style par défaut des boutons */
 div.stButton > button:first-child {
-    width: 100%;
-    background-color: #ff4b4b; /* Rouge Streamlit */
+    background-color: #2563eb; /* Bleu pro */
     color: white;
+    border-radius: 8px;
     border: none;
-    border-radius: 8px; /* Un peu plus arrondi */
     font-weight: bold;
     padding: 0.5rem 1rem;
-    transition: all 0.3s ease; /* Animation douce */
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
-/* Effet au survol de la souris (Hover) */
-div.stButton > button:hover {
-    background-color: #ff2b2b;
-    transform: scale(1.02); /* Le bouton grossit légèrement */
-    box-shadow: 0 4px 6px rgba(0,0,0,0.2); /* Petite ombre */
+/* Au survol de la souris */
+div.stButton > button:first-child:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px); /* Le bouton monte un peu */
+    box-shadow: 0 6px 8px rgba(0,0,0,0.2);
 }
 
-/* Texte d'information (Année, durée...) */
-.info-text {
-    font-size: 0.9rem;
-    color: #888;
-    margin-bottom: 5px;
+/* Quand on clique */
+div.stButton > button:active {
+    background-color: #1e40af;
+    transform: translateY(0);
 }
 
-/* Titres des films */
-.titre-film {
-    font-weight: 700;
-    margin-top: 5px;
-    font-size: 1rem;
-    white-space: nowrap;      /* Empêche le titre de passer à la ligne */
-    overflow: hidden;         /* Cache ce qui dépasse */
-    text-overflow: ellipsis;  /* Ajoute "..." à la fin */
+/* --- TEXTES DIVERS --- */
+strong {
+    color: #f3f4f6;
+}
+
+/* --- CORRECTION BARRE DE RECHERCHE --- */
+
+/* Force la couleur du label "Rechercher un film..." en blanc */
+.stSelectbox label p {
+    color: white !important;
+    font-size: 1.2rem; /* Un peu plus gros */
+    font-weight: bold;
+}
+
+/* Change la couleur du texte à l'intérieur de la boite si besoin */
+div[data-baseweb="select"] {
+    cursor: pointer;
+}
+
+/* Optionnel : Si tu veux que la liste déroulante soit plus jolie */
+ul[data-testid="stSelectboxVirtualDropdown"] li {
+    background-color: #1f2937; /* Fond gris foncé */
+    color: white; /* Texte blanc */
 }
